@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_screen">#F4F6FF</color>
+    <color name="card_coach_bg">#F0F4FF</color>
+    <color name="card_mid_bg">#FAFBFF</color>
+    <color name="coach_ac">#065F46</color>
+    <color name="coach_engine">#1F2937</color>
+    <color name="coach_gen">#D97706</color>
+    <color name="coach_sleeper">#1D4ED8</color>
+    <color name="green_live">#00FF88</color>
+    <color name="green_ontime">#059669</color>
+    <color name="navy_deep">#0A2463</color>
+    <color name="navy_light">#3B5EB6</color>
+    <color name="navy_medium">#1E3A8A</color>
+    <color name="red_late">#DC2626</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_primary">#0A2463</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="yellow_bright">#FFD700</color>
+    <color name="yellow_warm">#F59E0B</color>
+    <string name="app_name">ನಮ್ಮ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್</string>
+    <string name="arrival">ಆಗಮನ</string>
+    <string name="back">ಹಿಂದೆ</string>
+    <string name="departure">ನಿರ್ಗಮನ</string>
+    <string name="go">ಮುಂದೆ ಹೋಗಿ</string>
+    <string name="on_time">✓ ಸಮಯಕ್ಕೆ ಸರಿ</string>
+    <string name="platform">ಪ್ಲಾಟ್ಫಾರ್ಮ್</string>
+    <string name="select_station">ನಿಮ್ಮ ನಿಲ್ದಾಣ ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="speak_kn">ಕನ್ನಡದಲ್ಲಿ ಪ್ರಕಟಣೆ ಕೇಳಿ</string>
+    <string name="stop_speaking">ನಿಲ್ಲಿಸಿ</string>
+    <string name="tagline">ಕನ್ನಡದಲ್ಲಿ ರೈಲು ಮಾಹಿತಿ</string>
+    <string name="tts_loading">ಭಾಷಣ ಸಿದ್ಧಗೊಳ್ಳುತ್ತಿದೆ…</string>
+    <style name="Theme.NammaPlatform" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/navy_deep</item>
+        <item name="colorPrimaryDark">@color/navy_deep</item>
+        <item name="colorAccent">@color/yellow_bright</item>
+        <item name="android:statusBarColor">@color/navy_deep</item>
+        <item name="android:navigationBarColor">@color/navy_deep</item>
+        <item name="android:windowBackground">@color/navy_deep</item>
+    </style>
+    <style name="Theme.NammaPlatform.Splash" parent="Theme.NammaPlatform">
+        <item name="android:windowBackground">@color/navy_deep</item>
+        <item name="android:statusBarColor">@color/navy_deep</item>
+    </style>
+</resources>

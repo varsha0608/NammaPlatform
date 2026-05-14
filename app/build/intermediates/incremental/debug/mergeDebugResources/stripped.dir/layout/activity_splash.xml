@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/navy_deep"
+    android:padding="32dp">
+
+    <TextView
+        android:id="@+id/ivTrainLogo"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:text="🚂"
+        android:textSize="56sp"
+        android:gravity="center"
+        android:background="@drawable/bg_logo_circle"
+        android:layout_marginBottom="28dp"/>
+
+    <TextView
+        android:id="@+id/tvAppNameKn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ನಮ್ಮ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್"
+        android:textSize="34sp"
+        android:textColor="@color/yellow_bright"
+        android:textStyle="bold"
+        android:letterSpacing="0.02"/>
+
+    <TextView
+        android:id="@+id/tvAppNameEn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NAMMA PLATFORM"
+        android:textSize="13sp"
+        android:textColor="@color/white_60"
+        android:letterSpacing="0.15"
+        android:layout_marginTop="4dp"/>
+
+    <View
+        android:layout_width="56dp"
+        android:layout_height="3dp"
+        android:background="@color/yellow_bright"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvTagline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ಕನ್ನಡದಲ್ಲಿ ರೈಲು ಮಾಹಿತಿ"
+        android:textSize="15sp"
+        android:textColor="@color/white_80"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Railway info in Kannada"
+        android:textSize="12sp"
+        android:textColor="@color/white_40"
+        android:layout_marginTop="6dp"/>
+
+</LinearLayout>

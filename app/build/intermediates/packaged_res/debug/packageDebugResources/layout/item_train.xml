@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_train_card"
+    android:layout_marginBottom="16dp">
+
+    <!-- TOP BAND: Train name + Platform badge -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/navy_deep"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp">
+
+        <!-- Train name block -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvTrainNameKn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="19sp"
+                android:textColor="@color/yellow_bright"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvTrainNameEn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                android:textColor="@color/white_60"
+                android:layout_marginTop="2dp"/>
+
+            <TextView
+                android:id="@+id/tvTrainNumber"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:textColor="@color/white_40"
+                android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <!-- Platform badge (big yellow circle) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <LinearLayout
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/bg_platform_circle"
+                android:orientation="vertical"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="PF"
+                    android:textSize="9sp"
+                    android:textColor="@color/navy_deep"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.1"/>
+
+                <TextView
+                    android:id="@+id/tvPlatformNum"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="28sp"
+                    android:textColor="@color/navy_deep"
+                    android:textStyle="bold"
+                    android:lineSpacingMultiplier="0.85"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ಪ್ಲಾಟ್ಫಾರ್ಮ್"
+                android:textSize="9sp"
+                android:textColor="@color/white_50"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- MIDDLE ROW: Destination + Time + Status -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/card_mid_bg"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
+
+        <!-- Destination -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="→ ಗಮ್ಯಸ್ಥಾನ"
+                android:textSize="10sp"
+                android:textColor="@color/text_hint"
+                android:textStyle="bold"
+                android:letterSpacing="0.05"/>
+
+            <TextView
+                android:id="@+id/tvDestKn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="18sp"
+                android:textColor="@color/navy_deep"
+                android:textStyle="bold"
+                android:layout_marginTop="2dp"/>
+
+            <TextView
+                android:id="@+id/tvDestEn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="11sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="1dp"/>
+        </LinearLayout>
+
+        <!-- Time block -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_marginEnd="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ಆಗಮನ"
+                android:textSize="9sp"
+                android:textColor="@color/text_hint"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/tvArrivalTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="22sp"
+                android:textColor="@color/navy_deep"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ನಿರ್ಗಮನ"
+                android:textSize="9sp"
+                android:textColor="@color/text_hint"
+                android:gravity="center"
+                android:layout_marginTop="2dp"/>
+
+            <TextView
+                android:id="@+id/tvDepartureTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:gravity="center"/>
+        </LinearLayout>
+
+        <!-- Status badge -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="11sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"/>
+    </LinearLayout>
+
+    <!-- COACH SECTION -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/card_coach_bg"
+        android:paddingTop="12dp"
+        android:paddingBottom="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🚃  ಬೋಗಿ ಸ್ಥಾನ"
+                android:textSize="12sp"
+                android:textColor="@color/navy_deep"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ಎಂಜಿನ್ ಕಡೆ →"
+                android:textSize="10sp"
+                android:textColor="@color/text_hint"/>
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvCoaches"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:overScrollMode="never"/>
+
+        <!-- Legend -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="4dp">
+
+            <View android:layout_width="10dp" android:layout_height="10dp"
+                android:background="@color/coach_engine" android:layout_marginEnd="4dp"
+                android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ಇಂಜಿನ್" android:textSize="10sp" android:textColor="@color/text_secondary"
+                android:layout_marginEnd="12dp"/>
+
+            <View android:layout_width="10dp" android:layout_height="10dp"
+                android:background="@color/coach_gen" android:layout_marginEnd="4dp"
+                android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ಸಾಮಾನ್ಯ" android:textSize="10sp" android:textColor="@color/text_secondary"
+                android:layout_marginEnd="12dp"/>
+
+            <View android:layout_width="10dp" android:layout_height="10dp"
+                android:background="@color/coach_sleeper" android:layout_marginEnd="4dp"
+                android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ಸ್ಲೀಪರ್" android:textSize="10sp" android:textColor="@color/text_secondary"
+                android:layout_marginEnd="12dp"/>
+
+            <View android:layout_width="10dp" android:layout_height="10dp"
+                android:background="@color/coach_ac" android:layout_marginEnd="4dp"
+                android:layout_gravity="center_vertical"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="AC" android:textSize="10sp" android:textColor="@color/text_secondary"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- SPEAK BUTTON -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/card_coach_bg"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:id="@+id/btnSpeak"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_speak_btn"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🔊"
+                android:textSize="20sp"
+                android:layout_marginEnd="10dp"/>
+
+            <TextView
+                android:id="@+id/tvSpeakLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ಕನ್ನಡದಲ್ಲಿ ಪ್ರಕಟಣೆ ಕೇಳಿ"
+                android:textSize="15sp"
+                android:textColor="@color/yellow_bright"
+                android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+
+</LinearLayout>

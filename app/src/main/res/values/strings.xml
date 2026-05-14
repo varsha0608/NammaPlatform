@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಮ್ಮ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್</string>
+    <string name="select_station">ನಿಮ್ಮ ನಿಲ್ದಾಣ ಆಯ್ಕೆ ಮಾಡಿ</string>
+    <string name="platform">ಪ್ಲಾಟ್ಫಾರ್ಮ್</string>
+    <string name="speak_kn">ಕನ್ನಡದಲ್ಲಿ ಪ್ರಕಟಣೆ ಕೇಳಿ</string>
+    <string name="stop_speaking">ನಿಲ್ಲಿಸಿ</string>
+    <string name="arrival">ಆಗಮನ</string>
+    <string name="departure">ನಿರ್ಗಮನ</string>
+    <string name="back">ಹಿಂದೆ</string>
+    <string name="on_time">✓ ಸಮಯಕ್ಕೆ ಸರಿ</string>
+    <string name="tagline">ಕನ್ನಡದಲ್ಲಿ ರೈಲು ಮಾಹಿತಿ</string>
+    <string name="go">ಮುಂದೆ ಹೋಗಿ</string>
+    <string name="tts_loading">ಭಾಷಣ ಸಿದ್ಧಗೊಳ್ಳುತ್ತಿದೆ…</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Core -->
+    <color name="navy_deep">#0A2463</color>
+    <color name="navy_medium">#1E3A8A</color>
+    <color name="navy_light">#3B5EB6</color>
+    <color name="yellow_bright">#FFD700</color>
+    <color name="yellow_warm">#F59E0B</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_screen">#F4F6FF</color>
+    <color name="card_mid_bg">#FAFBFF</color>
+    <color name="card_coach_bg">#F0F4FF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#0A2463</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+
+    <!-- Status -->
+    <color name="green_ontime">#059669</color>
+    <color name="red_late">#DC2626</color>
+    <color name="green_live">#00FF88</color>
+
+    <!-- Coach colors (for legend) -->
+    <color name="coach_engine">#1F2937</color>
+    <color name="coach_gen">#D97706</color>
+    <color name="coach_sleeper">#1D4ED8</color>
+    <color name="coach_ac">#065F46</color>
+</resources>

@@ -1,0 +1,204 @@
+{
+  "stations": [
+    {
+      "id": "YPR",
+      "name": "Yesvantpur Junction",
+      "kannada_name": "ಯಶವಂತಪುರ ಜಂಕ್ಷನ್",
+      "platforms": 6,
+      "trains": [
+        {
+          "train_number": "12627",
+          "train_name": "Karnataka Express",
+          "kannada_name": "ಕರ್ನಾಟಕ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "destination": "New Delhi",
+          "kannada_destination": "ನವದೆಹಲಿ",
+          "platform": 2,
+          "arrival_time": "06:15",
+          "departure_time": "06:25",
+          "status": "On Time",
+          "coach_sequence": ["ENG","GEN","GEN","S1","S2","S3","S4","S5","SL","A1","A2","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ, ಗಮನಿಸಿ. ಕರ್ನಾಟಕ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು ನಂಬರ್ ಒಂದು ಎರಡು ಆರು ಎರಡು ಏಳು, ನವದೆಹಲಿಗೆ ಹೋಗುವ ರೈಲು, ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಎರಡರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿ ಎಂಜಿನ್ ಹಿಂದೆ ಇರುತ್ತದೆ. ದಯವಿಟ್ಟು ಸಾಲಿನಲ್ಲಿ ನಿಲ್ಲಿ."
+        },
+        {
+          "train_number": "16536",
+          "train_name": "Gol Gumbaz Express",
+          "kannada_name": "ಗೋಲ್ ಗುಂಬಝ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "destination": "Bijapur",
+          "kannada_destination": "ವಿಜಯಪುರ",
+          "platform": 4,
+          "arrival_time": "07:40",
+          "departure_time": "07:50",
+          "status": "On Time",
+          "coach_sequence": ["ENG","GEN","GEN","S1","S2","S3","S4","SL","A1","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ಗೋಲ್ ಗುಂಬಝ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು ವಿಜಯಪುರಕ್ಕೆ ಹೋಗುವ ರೈಲು ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ನಾಲ್ಕರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ. ಸಾಮಾನ್ಯ ಬೋಗಿ ಎಂಜಿನ್ ಹಿಂದೆ ಇರುತ್ತದೆ."
+        },
+        {
+          "train_number": "11035",
+          "train_name": "Sharavathi Express",
+          "kannada_name": "ಶರಾವತಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "destination": "Mumbai CSMT",
+          "kannada_destination": "ಮುಂಬೈ",
+          "platform": 1,
+          "arrival_time": "09:15",
+          "departure_time": "09:30",
+          "status": "5 min late",
+          "coach_sequence": ["ENG","GEN","GEN","S1","S2","S3","SL","B1","A1","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ಶರಾವತಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಮುಂಬೈಗೆ ಹೋಗುವ ರೈಲು ಐದು ನಿಮಿಷ ತಡವಾಗಿ ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಒಂದರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ."
+        }
+      ]
+    },
+    {
+      "id": "BAND",
+      "name": "Banaswadi",
+      "kannada_name": "ಬನಸ್ವಾಡಿ",
+      "platforms": 2,
+      "trains": [
+        {
+          "train_number": "12658",
+          "train_name": "KSR Bengaluru Express",
+          "kannada_name": "ಕೆ.ಎಸ್.ಆರ್. ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "destination": "Chennai Central",
+          "kannada_destination": "ಚೆನ್ನೈ",
+          "platform": 1,
+          "arrival_time": "08:10",
+          "departure_time": "08:15",
+          "status": "On Time",
+          "coach_sequence": ["ENG","GEN","S1","S2","S3","S4","SL","A1","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ಚೆನ್ನೈ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ರೈಲು ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಒಂದರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ."
+        },
+        {
+          "train_number": "17326",
+          "train_name": "Vishwamanava Express",
+          "kannada_name": "ವಿಶ್ವಮಾನವ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "destination": "Mysuru",
+          "kannada_destination": "ಮೈಸೂರು",
+          "platform": 2,
+          "arrival_time": "10:30",
+          "departure_time": "10:40",
+          "status": "On Time",
+          "coach_sequence": ["ENG","GEN","GEN","S1","S2","S3","SL","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ಮೈಸೂರು ವಿಶ್ವಮಾನವ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಎರಡರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ."
+        },
+        {
+          "train_number": "56525",
+          "train_name": "Hassan Passenger",
+          "kannada_name": "ಹಾಸನ ಪ್ಯಾಸೆಂಜರ್",
+          "destination": "Hassan",
+          "kannada_destination": "ಹಾಸನ",
+          "platform": 1,
+          "arrival_time": "13:20",
+          "departure_time": "13:25",
+          "status": "On Time",
+          "coach_sequence": ["ENG","GEN","GEN","GEN","S1","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ಹಾಸನ ಪ್ಯಾಸೆಂಜರ್ ರೈಲು ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಒಂದರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ."
+        }
+      ]
+    },
+    {
+      "id": "MLND",
+      "name": "Malleswaram",
+      "kannada_name": "ಮಲ್ಲೇಶ್ವರಂ",
+      "platforms": 2,
+      "trains": [
+        {
+          "train_number": "16557",
+          "train_name": "Rajyarani Express",
+          "kannada_name": "ರಾಜ್ಯರಾಣಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "destination": "Mysuru",
+          "kannada_destination": "ಮೈಸೂರು",
+          "platform": 1,
+          "arrival_time": "07:00",
+          "departure_time": "07:05",
+          "status": "On Time",
+          "coach_sequence": ["ENG","GEN","GEN","S1","S2","S3","SL","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ಮೈಸೂರು ರಾಜ್ಯರಾಣಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಒಂದರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ."
+        },
+        {
+          "train_number": "06215",
+          "train_name": "Kaveri Express",
+          "kannada_name": "ಕಾವೇರಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "destination": "Tirupati",
+          "kannada_destination": "ತಿರುಪತಿ",
+          "platform": 2,
+          "arrival_time": "09:45",
+          "departure_time": "09:55",
+          "status": "On Time",
+          "coach_sequence": ["ENG","GEN","GEN","S1","S2","S3","S4","SL","A1","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ತಿರುಪತಿ ಕಾವೇರಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಎರಡರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ."
+        },
+        {
+          "train_number": "16591",
+          "train_name": "Hampi Express",
+          "kannada_name": "ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "destination": "Hospet",
+          "kannada_destination": "ಹೊಸಪೇಟೆ",
+          "platform": 1,
+          "arrival_time": "22:15",
+          "departure_time": "22:25",
+          "status": "On Time",
+          "coach_sequence": ["ENG","GEN","GEN","S1","S2","S3","S4","SL","B1","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ಹಂಪಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಹೊಸಪೇಟೆಗೆ ಹೋಗುವ ರೈಲು ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಒಂದರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ."
+        }
+      ]
+    },
+    {
+      "id": "KJM",
+      "name": "Krishnarajapuram",
+      "kannada_name": "ಕೃಷ್ಣರಾಜಪುರಂ",
+      "platforms": 3,
+      "trains": [
+        {
+          "train_number": "12609",
+          "train_name": "Mysuru Express",
+          "kannada_name": "ಮೈಸೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "destination": "Mysuru",
+          "kannada_destination": "ಮೈಸೂರು",
+          "platform": 2,
+          "arrival_time": "06:50",
+          "departure_time": "06:55",
+          "status": "On Time",
+          "coach_sequence": ["ENG","GEN","GEN","S1","S2","S3","SL","A1","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ಮೈಸೂರು ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಎರಡರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ."
+        },
+        {
+          "train_number": "22625",
+          "train_name": "Tuticorin Express",
+          "kannada_name": "ತೂತುಕುಡಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್",
+          "destination": "Tuticorin",
+          "kannada_destination": "ತೂತುಕುಡಿ",
+          "platform": 1,
+          "arrival_time": "08:30",
+          "departure_time": "08:35",
+          "status": "On Time",
+          "coach_sequence": ["ENG","GEN","GEN","S1","S2","S3","S4","SL","A1","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ತೂತುಕುಡಿ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಒಂದರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ."
+        },
+        {
+          "train_number": "56914",
+          "train_name": "Bangalore Passenger",
+          "kannada_name": "ಬೆಂಗಳೂರು ಪ್ಯಾಸೆಂಜರ್",
+          "destination": "Bengaluru City",
+          "kannada_destination": "ಬೆಂಗಳೂರು",
+          "platform": 3,
+          "arrival_time": "11:00",
+          "departure_time": "11:05",
+          "status": "10 min late",
+          "coach_sequence": ["ENG","GEN","GEN","GEN","S1","S2","EOG"],
+          "general_coach_position": 1,
+          "kannada_announcement": "ಗಮನಿಸಿ. ಬೆಂಗಳೂರು ಪ್ಯಾಸೆಂಜರ್ ರೈಲು ಹತ್ತು ನಿಮಿಷ ತಡವಾಗಿ ಪ್ಲಾಟ್ಫಾರ್ಮ್ ನಂಬರ್ ಮೂರರಲ್ಲಿ ಆಗಮಿಸಲಿದೆ."
+        }
+      ]
+    }
+  ]
+}

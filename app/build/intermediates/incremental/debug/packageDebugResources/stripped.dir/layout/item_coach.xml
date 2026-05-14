@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_marginEnd="6dp">
+
+    <!-- "Stand here" label — only visible for general coach -->
+    <TextView
+        android:id="@+id/tvStandHere"
+        android:layout_width="wrap_content"
+        android:layout_height="14dp"
+        android:text="▼ ಇಲ್ಲಿ"
+        android:textSize="9sp"
+        android:textColor="@color/yellow_bright"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:visibility="invisible"/>
+
+    <!-- Coach box -->
+    <LinearLayout
+        android:id="@+id/coachCard"
+        android:layout_width="58dp"
+        android:layout_height="72dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="4dp">
+
+        <TextView
+            android:id="@+id/tvCoachEmoji"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:gravity="center"/>
+
+        <TextView
+            android:id="@+id/tvCoachTag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="8sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:letterSpacing="0.05"/>
+
+        <TextView
+            android:id="@+id/tvCoachKn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="11sp"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="1dp"/>
+
+        <TextView
+            android:id="@+id/tvCoachLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="10sp"
+            android:textColor="@color/white_70"
+            android:gravity="center"/>
+    </LinearLayout>
+</LinearLayout>

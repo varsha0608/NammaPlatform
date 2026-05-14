@@ -1,0 +1,198 @@
+[
+    {
+        "merged": "com.namma.platform.app-debug-33:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.namma.platform.app-main-35:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/layout_activity_station.xml.flat",
+        "source": "com.namma.platform.app-main-35:/layout/activity_station.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.namma.platform.app-main-35:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_coach_engine.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_coach_engine.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/anim_fade_out.xml.flat",
+        "source": "com.namma.platform.app-main-35:/anim/fade_out.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_station_code.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_station_code.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_speak_btn.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_speak_btn.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_live_pulse.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_live_pulse.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_platform_circle.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_platform_circle.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_dropdown.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_dropdown.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.namma.platform.app-main-35:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_coach_sleeper.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_coach_sleeper.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_header_notch.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_header_notch.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_speak_active.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_speak_active.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.namma.platform.app-main-35:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_coach_ac.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_coach_ac.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_stat_chip.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_stat_chip.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/anim_fade_in.xml.flat",
+        "source": "com.namma.platform.app-main-35:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_status_late.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_status_late.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/anim_slide_out_right.xml.flat",
+        "source": "com.namma.platform.app-main-35:/anim/slide_out_right.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.namma.platform.app-main-35:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_logo_circle_small.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_logo_circle_small.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_code_badge.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_code_badge.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_search_box.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_search_box.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.namma.platform.app-main-35:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_live_badge.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_live_badge.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/raw_trains_data.json.flat",
+        "source": "com.namma.platform.app-main-35:/raw/trains_data.json"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.namma.platform.app-main-35:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/anim_slide_up.xml.flat",
+        "source": "com.namma.platform.app-main-35:/anim/slide_up.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_coach_gen_highlight.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_coach_gen_highlight.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_go_btn.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_go_btn.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/layout_activity_main.xml.flat",
+        "source": "com.namma.platform.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_status_ontime.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_status_ontime.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/layout_item_train.xml.flat",
+        "source": "com.namma.platform.app-main-35:/layout/item_train.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/anim_slide_out_left.xml.flat",
+        "source": "com.namma.platform.app-main-35:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/anim_slide_in_right.xml.flat",
+        "source": "com.namma.platform.app-main-35:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/layout_activity_splash.xml.flat",
+        "source": "com.namma.platform.app-main-35:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_preview_card.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_preview_card.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_bottom_sheet.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.namma.platform.app-main-35:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_coach_general.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_coach_general.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_logo_circle.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_logo_circle.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_train_card.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_train_card.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/drawable_bg_coach_pantry.xml.flat",
+        "source": "com.namma.platform.app-main-35:/drawable/bg_coach_pantry.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.namma.platform.app-main-35:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/anim_slide_in_left.xml.flat",
+        "source": "com.namma.platform.app-main-35:/anim/slide_in_left.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/layout_item_station.xml.flat",
+        "source": "com.namma.platform.app-main-35:/layout/item_station.xml"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.namma.platform.app-main-35:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.namma.platform.app-debug-33:/layout_item_coach.xml.flat",
+        "source": "com.namma.platform.app-main-35:/layout/item_coach.xml"
+    }
+]
